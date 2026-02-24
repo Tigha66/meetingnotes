@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MeetingNotesAI - AI Meeting Notes</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    .glass{background:rgba(255,255,255,0.05);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,0.1)}
+    .gradient-text{background:linear-gradient(135deg,#10b981,#06b6d4);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+  </style>
+</head>
+<body class="bg-[#0a0a0f] min-h-screen text-white">
+  <header class="glass sticky top-0">
+    <div class="max-w-7xl mx-auto px-8 py-5 flex items-center justify-between">
+      <div class="flex items-center gap-4">
+        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-emerald-500 to-cyan-600 flex items-center justify-center shadow-lg">
+          <i class="fas fa-microphone text-2xl"></i>
+        </div>
+        <div><h1 class="text-2xl font-bold gradient-text">MeetingNotesAI</h1><p class="text-xs text-slate-400">AI Meeting Notes & Action Items</p></div>
+      </div>
+    </div>
+  </header>
+  <main class="max-w-7xl mx-auto px-8 py-10">
+    <div class="grid grid-cols-4 gap-6 mb-10">
+      <div class="glass rounded-2xl p-6"><p class="text-slate-400 text-sm mb-2">Meetings</p><p class="text-4xl font-bold">12</p></div>
+      <div class="glass rounded-2xl p-6"><p class="text-slate-400 text-sm mb-2">Notes Generated</p><p class="text-4xl font-bold text-emerald-400">156</p></div>
+      <div class="glass rounded-2xl p-6"><p class="text-slate-400 text-sm mb-2">Tasks Created</p><p class="text-4xl font-bold text-cyan-400">48</p></div>
+      <div class="glass rounded-2xl p-6"><p class="text-slate-400 text-sm mb-2">Time Saved</p><p class="text-4xl font-bold">8.5h</p></div>
+    </div>
+    <div class="grid lg:grid-cols-3 gap-8">
+      <div class="glass rounded-2xl p-8">
+        <h2 class="text-xl font-bold mb-6"><i class="fas fa-upload text-emerald-400 mr-3"></i>Upload Meeting</h2>
+        <div class="border-2 border-dashed border-white/20 rounded-xl p-8 text-center">
+          <i class="fas fa-cloud-upload-alt text-4xl text-slate-400 mb-4"></i>
+          <p class="text-slate-400">Drop recording or transcript</p>
+          <button class="mt-4 px-6 py-2 bg-emerald-500 rounded-xl font-medium">Upload</button>
+        </div>
+      </div>
+      <div class="col-span-2 glass rounded-2xl p-8">
+        <h2 class="text-xl font-bold mb-6"><i class="fas fa-list text-cyan-400 mr-3"></i>Recent Meetings</h2>
+        <div class="space-y-3">
+          <div class="bg-white/5 rounded-xl p-4">
+            <div class="flex items-center justify-between mb-2">
+              <div><p class="font-semibold">Weekly Team Standup</p><p class="text-slate-400 text-sm">30 min • Yesterday</p></div>
+              <span class="px-3 py-1 rounded-lg text-xs bg-green-500/20 text-green-400">Notes Ready</span>
+            </div>
+            <p class="text-slate-400 text-sm">3 tasks extracted</p>
+          </div>
+          <div class="bg-white/5 rounded-xl p-4">
+            <div class="flex items-center justify-between mb-2">
+              <div><p class="font-semibold">Client Review Call</p><p class="text-slate-400 text-sm">45 min • 3 days ago</p></div>
+              <span class="px-3 py-1 rounded-lg text-xs bg-green-500/20 text-green-400">Notes Ready</span>
+            </div>
+            <p class="text-slate-400 text-sm">5 tasks extracted</p>
+          </div>
+          <div class="bg-white/5 rounded-xl p-4">
+            <div class="flex items-center justify-between mb-2">
+              <div><p class="font-semibold">Product Planning</p><p class="text-slate-400 text-sm">60 min • 1 week ago</p></div>
+              <span class="px-3 py-1 rounded-lg text-xs bg-green-500/20 text-green-400">Notes Ready</span>
+            </div>
+            <p class="text-slate-400 text-sm">8 tasks extracted</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
